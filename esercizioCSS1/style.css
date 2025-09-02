@@ -1,0 +1,62 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #252222;
+}
+
+h1, h2, h3, h4, h5 {
+    color: #18c52a;
+    font-family: 'Ubuntu', sans-serif;
+    text-transform: uppercase;
+    font-size: 1.5rem;
+}
+
+header {
+    background: url(https://picsum.photos/1920/1080);
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 20px 20px;
+}
+
+article > img {
+    width: 50%;
+    height: auto;
+    border-radius: 10px;
+}
+
+header > nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    padding: 0;
+}
+
+.nav-links > li {
+    margin: 0 10px;
+}
+
+.nav-links > li > a {
+    text-decoration: none;
+}
+
+a:hover {
+    color: #c5ab18;
+    background-color: aquamarine;
+}
+
+a:focus {
+    color: red;
+    outline: none;
+}
+
+a:visited {
+    color: rgb(225, 255, 2);
+}
